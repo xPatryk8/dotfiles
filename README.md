@@ -24,5 +24,6 @@ I use stow for managing symlinks.
 
 ``` bash
     git clone https://github.com/xPatryk8/dotfiles ~/dotfiles
-    stow dotfiles 
+    cd ~/dotfiles
+    stow . 
 ```
