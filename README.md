@@ -1,22 +1,19 @@
 All config that I need.
 I use stow for managing symlinks.
 
-## Requirements
-- git
+## Programs that have configs
 - neovim
 - tmux
 - hyprland
 - wezterm
-- rofi
-- waybar
-- swaync
-- Iosevka font
+- kitty
+- noctalia
+- bash
 
-## Usefull apps that I use
-- KDE connect
-- syncthing
-- lazygit
-- flameshot
+### Program that have configs, but I'm not using it more
+- rofi
+- swaync
+- waybar
 
 ## Installation
 
