@@ -4,7 +4,7 @@ MAIN_MOD = "SUPER"
 -- TERMINAL = "wezterm"
 TERMINAL = "kitty"
 FILE_MANAGER = TERMINAL .. " -e yazi"
-MENU = "rofi -modi drun,calc -show"
+-- MENU = "rofi -modi drun,calc -show"
 BROWSER_PRIV = "flatpak run app.zen_browser.zen --private-window"
 
 require("custom.keybinds")
@@ -81,6 +81,8 @@ hl.window_rule({
 	move = "20 monitor_h-120",
 	float = true,
 })
+
+
 
 
 -- For Noctalia Color templates

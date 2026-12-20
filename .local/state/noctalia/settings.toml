@@ -1,0 +1,292 @@
+config_version = 16
+
+[bar]
+order = [ "Top-bar" ]
+
+    [bar.Top-bar]
+    background_opacity = 0.89999997988343239
+    end = [ "tray", "notifications", "clipboard", "battery", "network", "bluetooth", "volume", "input_volume", "session" ]
+    margin_ends = 0
+    radius = 0
+    shadow = false
+    start = [ "workspaces" ]
+
+        [bar.Top-bar.dead_zone.actions]
+        left = "annotate"
+
+[battery]
+warning_threshold = 20
+
+[brightness]
+enable_ddcutil = true
+
+[calendar]
+
+[control_center.calendar]
+show_events_card = false
+
+[[control_center.shortcuts]]
+type = "wifi"
+
+[[control_center.shortcuts]]
+type = "bluetooth"
+
+[[control_center.shortcuts]]
+type = "nightlight"
+
+[[control_center.shortcuts]]
+type = "notification"
+
+[[control_center.shortcuts]]
+type = "power_profile"
+
+[desktop_widgets]
+enabled = false
+schema_version = 2
+widget_order = []
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget]
+
+[dock]
+icon_size = 30
+main_axis_padding = 11
+
+[hot_corners]
+enabled = true
+
+    [hot_corners.top_left]
+    action = "window_switcher"
+
+[keybinds]
+down = [ "Down", "Ctrl+n" ]
+up = [ "Up", "Ctrl+p" ]
+
+[location]
+address = "Zamch, Poland"
+
+[lockscreen_widgets]
+enabled = true
+schema_version = 2
+widget_order = [
+    "lockscreen-login-box@eDP-1",
+    "lockscreen-widget-0000000000000002",
+    "lockscreen-widget-0000000000000003",
+    "lockscreen-widget-0000000000000004",
+    "lockscreen-login-box@WAYLAND-1",
+    "lockscreen-login-box@FALLBACK"
+]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@FALLBACK"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "FALLBACK"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@FALLBACK".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@WAYLAND-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 445.0
+    cy = 744.00006103515625
+    output = "WAYLAND-1"
+    placement_height = 926.0
+    placement_width = 890.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@WAYLAND-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 906.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000002]
+    box_height = 192.97265625
+    box_width = 364.28125
+    cx = 960.0
+    cy = 108.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "clock"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000002.settings]
+        background = false
+        center_text = true
+        clock_style = "digital"
+        color = "secondary"
+        shadow = false
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000003]
+    box_height = 96.0
+    box_width = 256.0
+    cx = 960.0
+    cy = 220.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "weather"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000003.settings]
+        background = false
+        color = "secondary"
+        shadow = true
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000004]
+    box_height = 160.0
+    box_width = 400.0
+    cx = 232.0
+    cy = 118.00000762939453
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "media_player"
+
+[osd]
+offset_x = 15
+scale = 1.300000011920929
+
+[plugins]
+auto_update = "none"
+
+[shell]
+avatar_path = "/home/patryk/Downloads/QdGxxLfkycZrBsIfhEyEO.webp"
+panel_anchor_bar = "Top-bar"
+polkit_agent = true
+popup_shadows = false
+screen_time_enabled = true
+settings_window_translucent = true
+telemetry_enabled = true
+
+    [shell.launcher]
+    categories = false
+    sort_by_usage = false
+
+    [shell.panel]
+    floating_layer = "top"
+
+    [shell.screenshot]
+    confirm_region = true
+    show_cursor = true
+
+    [shell.shadow]
+    direction = "down_left"
+
+[system.monitor]
+enabled = false
+
+[theme]
+builtin = "Ayu"
+community_palette = "Mine"
+mode = "dark"
+pure_black_dark = true
+source = "wallpaper"
+wallpaper_scheme = "soft"
+
+    [theme.templates]
+    builtin_ids = [ "btop", "gtk4", "hyprland", "kitty", "qt" ]
+    community_ids = [ "lazygit", "yazi" ]
+
+[wallpaper]
+directory = "/home/patryk/dotfiles/wallpapers"
+fill_color = "on_primary"
+transition_on_startup = true
+
+    [wallpaper.default]
+    path = "/home/patryk/dotfiles/wallpapers/japan.jpg"
+
+    [wallpaper.last]
+    path = "/home/patryk/dotfiles/wallpapers/japan.jpg"
+
+    [wallpaper.monitors.eDP-1]
+    path = "/home/patryk/dotfiles/wallpapers/japan.jpg"
+
+[widget.battery]
+hide_when_full = true
+hide_when_plugged = true
+
+[widget.clock]
+format = "{:%H:%M | %d %b}"
+
+[widget.input_volume]
+show_label = false
+
+[widget.network]
+anchor = true
+show_label = false
+
+[widget.workspaces]
+style = "minimal"
