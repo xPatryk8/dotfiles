@@ -21,7 +21,7 @@ hl.monitor({
 ---- ENVIRONMENT VARIABLES ----
 hl.env("GDK_BACKEND", "wayland,x11,*")
 hl.env("GTK_THEME", "prefer-dark")
-hl.env("QT_QPA_PLATFORMTHEME", "kde")
+hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
 
 ---- INPUT ----
 hl.config({
