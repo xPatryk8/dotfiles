@@ -25,6 +25,9 @@ enable_ddcutil = true
 [control_center.calendar]
 show_events_card = false
 
+[control_center.media]
+show_visualizer = false
+
 [[control_center.shortcuts]]
 type = "wifi"
 
@@ -257,7 +260,7 @@ source = "wallpaper"
 wallpaper_scheme = "soft"
 
     [theme.templates]
-    builtin_ids = [ "btop", "gtk4", "hyprland", "kitty", "qt" ]
+    builtin_ids = [ "btop", "gtk3", "gtk4", "hyprland", "kitty", "qt" ]
     community_ids = [ "lazygit", "yazi" ]
 
 [wallpaper]
@@ -266,13 +269,13 @@ fill_color = "on_primary"
 transition_on_startup = true
 
     [wallpaper.default]
-    path = "/home/patryk/dotfiles/wallpapers/japan.jpg"
+    path = "/home/patryk/dotfiles/wallpapers/8.png"
 
     [wallpaper.last]
-    path = "/home/patryk/dotfiles/wallpapers/japan.jpg"
+    path = "/home/patryk/dotfiles/wallpapers/8.png"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/patryk/dotfiles/wallpapers/japan.jpg"
+    path = "/home/patryk/dotfiles/wallpapers/8.png"
 
 [widget.battery]
 hide_when_full = true
