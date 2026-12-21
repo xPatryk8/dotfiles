@@ -1,21 +1,24 @@
 All config that I need.
 I use stow for managing symlinks.
 
+The project has ./symlink.sh script that symlinks files in top folder
+and use stow to manage .config and .local. **This script is not fully tested.**
+
 ## Programs that have configs
 - neovim
 - tmux
 - hyprland
-- wezterm
 - kitty
 - noctalia
 - bash
 
 ### Program that have configs, but I'm not using it more
 - rofi
+- wezterm
 - swaync
 - waybar
 
-These folder are ignored by stow. To use it remove them from .stow-local-ignore.
+These programs are ignored by stow and by script.
 
 ## Installation
 
