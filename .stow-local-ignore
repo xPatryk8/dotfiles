@@ -1,3 +1,6 @@
 README.md
 .git
 wallpapers
+.config/waybar
+.config/rofi
+.config/swaync

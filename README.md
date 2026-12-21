@@ -15,6 +15,8 @@ I use stow for managing symlinks.
 - swaync
 - waybar
 
+These folder are ignored by stow. To use it remove them from .stow-local-ignore.
+
 ## Installation
 
 1. Clone the repository and install:
