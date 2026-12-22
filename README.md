@@ -1,25 +1,27 @@
-All config that I need.
-I use [chezmoi](https://www.chezmoi.io/) for managing dotfiles.
+# Dotfiles
 
-## Programs that have configs
-- neovim
+My personal configuration files, managed with [chezmoi](https://www.chezmoi.io/).
+
+## Configured programs
+
+- Bash
+- Hyprland
+- Kitty
+- Neovim
+- Noctalia
 - tmux
-- hyprland
-- kitty
-- noctalia
-- bash
-- wezterm
+- WezTerm
 
 ## Installation
 
-To copy dotfiles and appy them you can use chezmoi:
+On a new machine, install chezmoi, then run:
 
-``` bash
-  chezmoi init --apply https://github.com/xPatryk8/dotfiles
+```bash
+chezmoi init --apply https://github.com/xPatryk8/dotfiles.git
 ```
 
-If you just want to copy dotfiles to your machine simply run:
+To download the repository without applying the configs:
 
-``` bash
-    git clone https://github.com/xPatryk8/dotfiles
+```bash
+git clone https://github.com/xPatryk8/dotfiles.git
 ```
