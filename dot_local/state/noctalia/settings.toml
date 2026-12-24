@@ -293,7 +293,7 @@ wallpaper_scheme = "soft"
     community_ids = [ "lazygit", "yazi" ]
 
 [wallpaper]
-directory = "/home/patryk/dotfiles/wallpapers"
+directory = "/home/patryk/wallpapers/"
 fill_color = "on_primary"
 transition_on_startup = true
 
