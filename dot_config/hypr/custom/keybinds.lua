@@ -21,7 +21,7 @@ local workspaces_on_empty = {
   ["special:terminal"] = {TERMINAL},
   ["special:btop"] = {TERMINAL .. " -e btop"},
   ["special:file_manager"] = {FILE_MANAGER},
-  ["special:music"] = {"youtube-music"}
+  ["special:music"] = {"ytm-rs"}
 }
 
 hl.on("workspace.created", function(ws)
