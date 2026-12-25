@@ -1,0 +1,23 @@
+[shell.launcher.dmenu.entry.tmux]
+label = "Tmux Sessions"
+prefix = "tmux"
+glyph = "terminal"
+global = false
+freeform = true
+
+command = """
+printf 'Create new\n'
+tmux list-sessions -F '#{session_name}\t#{session_windows} windows' 2>/dev/null
+"""
+
+exec = """
+case "{selection}" in
+    "Create new")
+        kitty --hold sh -lc 'read -rp "New session name: " name; tmux new-session -s "$name"'
+        ;;
+    *)
+        SESSION=$(printf '%s' '{selection}' | cut -f1)
+        kitty --hold sh -lc "tmux attach-session -t '$SESSION'"
+        ;;
+esac
+"""
