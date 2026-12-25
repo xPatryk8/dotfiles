@@ -21,6 +21,25 @@ if [ -d ~/.bashrc.d ]; then
     done
 fi
 
+git_branch() {
+    git branch --show-current 2>/dev/null
+}
+
+set_prompt() {
+    local branch
+    branch=$(git_branch)
+
+    PS1='\[\e[96m\]\w\[\e[0m\]'
+
+    if [[ -n "$branch" ]]; then
+        PS1+='\[\e[90m\] on \[\e[35m\]'"$branch"
+    fi
+
+    PS1+='\[\e[0m\]\n\[\e[32m\]❯ \[\e[0m\]'
+}
+
+PROMPT_COMMAND=set_prompt
+
 export EDITOR='nvim'
 export VISUAL='nvim'
 
