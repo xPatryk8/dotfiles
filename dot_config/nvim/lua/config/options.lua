@@ -30,5 +30,5 @@ vim.opt.clipboard = ""
 
 vim.g.snippet = "none"
 
-vim.opt.laststatus = 3 -- global statusline
+vim.opt.laststatus = 3
 vim.opt.cmdheight = 0
