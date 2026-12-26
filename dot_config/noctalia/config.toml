@@ -21,3 +21,12 @@ case "{selection}" in
         ;;
 esac
 """
+
+[shell.launcher.dmenu.entry.dotfiles]
+label = "Dotfiles"
+prefix = ""
+glyph = "folder-cog"
+global = true
+
+command = "echo Dotfiles"
+exec = "kitty -d $HOME/.dotfiles"
