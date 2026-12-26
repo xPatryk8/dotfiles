@@ -30,3 +30,12 @@ global = true
 
 command = "echo Dotfiles"
 exec = "kitty -d $HOME/.dotfiles"
+
+[shell.launcher.dmenu.entry.projects]
+label = "Projects"
+prefix = "projects"
+glyph = "code"
+global = false
+
+command = "ls $HOME/projects/"
+exec = "kitty -d $HOME/projects/{selection}"
