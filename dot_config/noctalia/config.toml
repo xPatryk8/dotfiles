@@ -1,32 +1,123 @@
-[shell.launcher.dmenu.entry.tmux]
-label = "Tmux Sessions"
-prefix = "tmux"
-glyph = "terminal"
-global = false
-freeform = true
+[bar]
+order = [ "Top-bar" ]
 
-command = """
-printf 'Create new\n'
-tmux list-sessions -F '#{session_name}\t#{session_windows} windows' 2>/dev/null
-"""
+    [bar.Top-bar]
+    background_opacity = 0.90
+    end = [ "tray", "notifications", "clipboard", "battery", "network", "bluetooth", "volume", "input_volume", "session" ]
+    margin_ends = 0
+    radius = 0
+    shadow = false
+    start = [ "workspaces" ]
 
-exec = """
-case "{selection}" in
-    "Create new")
-        kitty --hold sh -lc 'read -rp "New session name: " name; tmux new-session -s "$name"'
-        ;;
-    *)
-        SESSION=$(printf '%s' '{selection}' | cut -f1)
-        kitty --hold sh -lc "tmux attach-session -t '$SESSION'"
-        ;;
-esac
-"""
+        [bar.Top-bar.dead_zone.actions]
+        left = "annotate"
 
-[shell.launcher.dmenu.entry.dotfiles]
-label = "Dotfiles"
-prefix = ""
-glyph = "folder-cog"
-global = true
+[battery]
+warning_threshold = 20
 
-command = "echo Dotfiles"
-exec = "kitty -d $HOME/.dotfiles"
+[brightness]
+enable_ddcutil = true
+
+[calendar]
+
+[control_center.calendar]
+show_events_card = false
+
+[control_center.media]
+show_visualizer = false
+
+[[control_center.shortcuts]]
+type = "wifi"
+
+[[control_center.shortcuts]]
+type = "bluetooth"
+
+[[control_center.shortcuts]]
+type = "nightlight"
+
+[[control_center.shortcuts]]
+type = "notification"
+
+[[control_center.shortcuts]]
+type = "power_profile"
+
+[desktop_widgets]
+enabled = false
+schema_version = 2
+
+[hot_corners]
+enabled = true
+
+    [hot_corners.top_left]
+    action = "window_switcher"
+
+[keybinds]
+down = [ "Down", "Ctrl+n" ]
+up = [ "Up", "Ctrl+p" ]
+
+[osd]
+offset_x = 15
+scale = 1.30
+
+[plugins]
+auto_update = "none"
+
+[shell]
+lang = "en_US.UTF-8"
+panel_anchor_bar = "Top-bar"
+polkit_agent = true
+popup_shadows = false
+screen_time_enabled = true
+settings_window_translucent = true
+telemetry_enabled = false
+
+    [shell.launcher]
+    categories = false
+    sort_by_usage = false
+
+    [shell.panel]
+    floating_layer = "top"
+
+    [shell.screenshot]
+    confirm_region = true
+    show_cursor = true
+
+    [shell.shadow]
+    direction = "down_left"
+
+[system.monitor]
+enabled = false
+
+[theme]
+builtin = "Ayu"
+community_palette = "Mine"
+mode = "dark"
+pure_black_dark = true
+source = "wallpaper"
+wallpaper_scheme = "soft"
+
+    [theme.templates]
+    builtin_ids = [ "btop", "gtk3", "gtk4", "hyprland", "kitty", "qt" ]
+    community_ids = [ "lazygit", "yazi" ]
+
+[wallpaper]
+directory = "$HOME/wallpapers/"
+fill_color = "on_primary"
+palette_source = "wallpaper"
+
+[widget.battery]
+hide_when_full = true
+hide_when_plugged = true
+
+[widget.clock]
+format = "{:%H:%M | %d %b}"
+
+[widget.input_volume]
+show_label = false
+
+[widget.network]
+anchor = true
+show_label = false
+
+[widget.workspaces]
+style = "minimal"
