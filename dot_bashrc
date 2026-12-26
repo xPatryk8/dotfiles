@@ -44,6 +44,7 @@ export EDITOR='nvim'
 export VISUAL='nvim'
 
 alias 'ls'='ls -h -o --color=auto'
+alias 'v'='nvim'
 alias 'update-dnf'='sudo dnf update'
 alias 'update-flatpak'='flatpak update'
 alias 'update-all'='update-dnf && update-flatpak'
