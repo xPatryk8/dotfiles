@@ -43,6 +43,10 @@ PROMPT_COMMAND=set_prompt
 export EDITOR='nvim'
 export VISUAL='nvim'
 
+mkcd() {
+  mkdir -p -- "$1" && cd -- "$1"
+}
+
 alias 'ls'='ls -h -o --color=auto'
 alias 'v'='nvim'
 alias 'update-dnf'='sudo dnf update'
