@@ -23,6 +23,7 @@ return {
 			vim.keymap.set("n", "<leader>fr", builtin.git_files, { desc = "[F]ind in git [R]epo" })
 			vim.keymap.set("n", "<leader>fb", builtin.buffers, { desc = "[F]ind in [B]uffers" })
 			vim.keymap.set("n", "<leader>fm", builtin.man_pages, { desc = "[F]ind in [M]an pages" })
+			vim.keymap.set("n", "<leader>fe", builtin.registers, { desc = "[F]ind in R[e]gisters" })
 		end,
 	},
 }
