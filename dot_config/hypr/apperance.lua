@@ -4,13 +4,12 @@ hl.config({
 		gaps_in = 3,
 		gaps_out = 1,
 
-		col = {
-			active_border = "#30343E",
-			inactive_border = "#000000",
-		},
-
 		layout = "scrolling",
 	},
+
+  scrolling = {
+    column_width = 0.8,
+  },
 
 	decoration = {
 		active_opacity = 1.0,

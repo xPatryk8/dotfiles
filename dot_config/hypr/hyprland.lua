@@ -1,13 +1,6 @@
-NEW_WORKSPACE = "./script/launch-on-new-workspace.sh"
-
-MAIN_MOD = "SUPER"
-TERMINAL = "kitty"
-FILE_MANAGER = TERMINAL .. " -e yazi"
-BROWSER_PRIV = "flatpak run app.zen_browser.zen --private-window"
-
-require("custom.keybinds")
-require("custom.apperance")
-require("custom.autostart")
+require("keybinds")
+require("apperance")
+require("autostart")
 
 ---- MONITORS ----
 hl.monitor({
@@ -28,8 +21,6 @@ hl.config({
 		kb_layout = "pl",
 		kb_variant = "",
 		kb_model = "pc105",
-		kb_options = "",
-		kb_rules = "",
 
 		follow_mouse = 1,
 
@@ -39,12 +30,6 @@ hl.config({
 			natural_scroll = false,
 		},
 	},
-})
-
-hl.gesture({
-	fingers = 3,
-	direction = "horizontal",
-	action = "workspace",
 })
 
 ---- WINDOWS AND WORKSPACES ----
