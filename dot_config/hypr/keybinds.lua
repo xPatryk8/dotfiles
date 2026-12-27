@@ -23,6 +23,8 @@ local binds = {
   { key = "SUPER + BackSpace",          dispatch = closeAllWindowsCurrentWorkspace  },
   { key = "Print",                      dispatch = hl.dsp.exec_cmd("flameshot gui") },
 
+  { key = "ALT + L", dispatch = hl.dsp.pass({ window = "class:app.zen_browser.zen"}) },
+
 -- Special workspaces
   { key = MAIN_MOD .. " + S",            dispatch = hl.dsp.workspace.toggle_special("terminal") } ,
   { key = MAIN_MOD .. " + X",            dispatch = hl.dsp.workspace.toggle_special("btop") },
