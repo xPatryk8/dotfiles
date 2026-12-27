@@ -22,8 +22,8 @@ return {
 			vim.keymap.set("n", "<leader>fg", builtin.live_grep, { desc = "[F]ind by [G]rep" })
 			vim.keymap.set("n", "<leader>fr", builtin.git_files, { desc = "[F]ind in git [R]epo" })
 			vim.keymap.set("n", "<leader>fb", builtin.buffers, { desc = "[F]ind in [B]uffers" })
-			vim.keymap.set("n", "<leader>fm", builtin.man_pages, { desc = "[F]ind in [M]an pages" })
-			vim.keymap.set("n", "<leader>fe", builtin.registers, { desc = "[F]ind in R[e]gisters" })
+      vim.keymap.set("n", "fm", function() builtin.man_pages({ sections = {"1", "2", "3"} }) end, { desc = "[F]ind in [M]an pages" })
+      vim.keymap.set("n", "<leader>fe", builtin.registers, { desc = "[F]ind in R[e]gisters" })
 		end,
 	},
 }
