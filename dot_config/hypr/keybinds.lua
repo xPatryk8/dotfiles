@@ -20,7 +20,7 @@ local binds = {
   { key = MAIN_MOD .. " + C",           dispatch = hl.dsp.window.close() },
   { key = MAIN_MOD .. " + V",           dispatch = hl.dsp.window.float({ action = "toggle" }) },
   { key = MAIN_MOD .. " + F12",         dispatch = hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'") },
-  { cmd = "SUPER + BackSpace",          dispatch = closeAllWindowsCurrentWorkspace  },
+  { key = "SUPER + BackSpace",          dispatch = closeAllWindowsCurrentWorkspace  },
   { key = "Print",                      dispatch = hl.dsp.exec_cmd("flameshot gui") },
 
 -- Special workspaces
@@ -43,8 +43,8 @@ local binds = {
   { key = MAIN_MOD .. " + F",            dispatch = hl.dsp.window.fullscreen() },
   { key = MAIN_MOD .. " + bracketleft",  dispatch = hl.dsp.focus({ workspace = "-1" }) },
   { key = MAIN_MOD .. " + bracketright", dispatch = hl.dsp.focus({ workspace = "+1" }) },
-  { key = MAIN_MOD .. " + mouse:272",    dispatch = hl.dsp.window.drag(),                                                                                          { mouse = true } },
-  { key = MAIN_MOD .. " + mouse:273",    dispatch = hl.dsp.window.resize(),                                                                                        { mouse = true } },
+  { key = MAIN_MOD .. " + mouse:272",    dispatch = hl.dsp.window.drag(),                    { mouse = true } },
+  { key = MAIN_MOD .. " + mouse:273",    dispatch = hl.dsp.window.resize(),                  { mouse = true } },
   { key = MAIN_MOD .. " + CTRL + H",     dispatch = hl.dsp.layout("colresize -0.15") },
   { key = MAIN_MOD .. " + CTRL + L",     dispatch = hl.dsp.layout("colresize +0.15") },
   { key = MAIN_MOD .. " + SHIFT + L",    dispatch = hl.dsp.window.move({ direction = "r" }) },
@@ -122,5 +122,3 @@ for i = 1, 10 do
       moveWindowsCurrentWorkspace(i, false)
   end)
 end
-
-
